@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-12-21T03:18:59 IST" name="Surefire suite" finished-at="2026-12-21T03:19:02 IST" duration-ms="2542">
+    <groups>
+    </groups>
+    <test started-at="2026-12-21T03:18:59 IST" name="Surefire test" finished-at="2026-12-21T03:19:02 IST" duration-ms="2542">
+      <class name="com.shopsphere.ui.CartDrawerUiTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.shopsphere.ui.CartDrawerUiTest@130c12b7]" started-at="2026-12-21T03:18:59 IST" name="setUp" finished-at="2026-12-21T03:19:01 IST" duration-ms="2023" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyCartDrawerOpensAndCloses()[pri:0, instance:com.shopsphere.ui.CartDrawerUiTest@130c12b7]" started-at="2026-12-21T03:19:01 IST" name="verifyCartDrawerOpensAndCloses" finished-at="2026-12-21T03:19:02 IST" duration-ms="302" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCartDrawerOpensAndCloses -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.shopsphere.ui.CartDrawerUiTest@130c12b7]" started-at="2026-12-21T03:19:02 IST" name="tearDown" finished-at="2026-12-21T03:19:02 IST" duration-ms="166" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.shopsphere.ui.CartDrawerUiTest -->
+    </test> <!-- Surefire test -->
+  </suite> <!-- Surefire suite -->
+</testng-results>

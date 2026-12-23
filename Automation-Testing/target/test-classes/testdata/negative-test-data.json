@@ -1,0 +1,32 @@
+{
+  "productValidation": {
+    "negativePrice": {
+      "name": "Negative Price Product",
+      "description": "Testing negative price validation",
+      "price": -500,
+      "category": "Electronics",
+      "brand": "Test Brand",
+      "image": "https://example.com/test.jpg",
+      "stock": 5
+    },
+    "zeroStock": {
+      "name": "Zero Stock Product",
+      "description": "Testing zero stock boundary",
+      "price": 1000,
+      "category": "Electronics",
+      "brand": "Test Brand",
+      "image": "https://example.com/test.jpg",
+      "stock": 0
+    },
+    "invalidRating": {
+      "name": "Invalid Rating Product",
+      "description": "Testing rating above maximum",
+      "price": 1000,
+      "category": "Electronics",
+      "brand": "Test Brand",
+      "image": "https://example.com/test.jpg",
+      "stock": 5,
+      "rating": 6
+    }
+  }
+}

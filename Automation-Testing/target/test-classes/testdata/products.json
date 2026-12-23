@@ -1,0 +1,48 @@
+{
+  "validProduct": {
+    "name": "Automation Test Product",
+    "description": "Product created for API automation testing",
+    "price": 2999,
+    "originalPrice": 3999,
+    "category": "Electronics",
+    "brand": "ShopSphere",
+    "image": "https://example.com/test-product.jpg",
+    "stock": 25,
+    "rating": 4.5
+  },
+  "invalidProduct": {
+    "name": "Invalid Test Product",
+    "description": "Product with an invalid price",
+    "price": -100,
+    "originalPrice": 100,
+    "category": "Electronics",
+    "brand": "ShopSphere",
+    "image": "https://example.com/invalid-product.jpg",
+    "stock": 10,
+    "rating": 4.0
+  },
+  "invalidCategoryProduct": {
+    "name": "Invalid Category Product",
+    "description": "Product with an unsupported category",
+    "price": 1000,
+    "originalPrice": 1500,
+    "category": "InvalidCategory",
+    "brand": "ShopSphere",
+    "image": "https://example.com/category-product.jpg",
+    "stock": 10,
+    "rating": 4.0
+  },
+  "productApi": {
+    "productId": "6b2306a3a834fc58f2b7dfb5",
+    "expectedProductName": "Premium Digital Camera",
+    "searchKeyword": "Camera",
+    "category": "Electronics",
+    "minimumPrice": 40000,
+    "maximumPrice": 50000,
+    "sortOrder": "price_asc",
+    "page": 1,
+    "limit": 1,
+    "invalidProductId": "invalid123",
+    "nonExistingProductId": "507f1f77bcf86cd799439011"
+  }
+}

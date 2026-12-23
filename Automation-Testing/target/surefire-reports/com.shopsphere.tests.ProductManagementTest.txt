@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.shopsphere.tests.ProductManagementTest
+-------------------------------------------------------------------------------
+Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.252 s -- in com.shopsphere.tests.ProductManagementTest
